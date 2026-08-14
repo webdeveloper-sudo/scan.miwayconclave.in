@@ -28,7 +28,7 @@ export default function QRPassCard({ participant }: QRPassCardProps) {
           await drawPassCardOnCanvas(canvasRef.current, participant, dataUrl);
         }
       } catch (err) {
-        console.error('Pass rendering failed:', err);
+        console.error('Pass rendering faaaailed:', err);
       } finally {
         setIsRendering(false);
       }
