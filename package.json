@@ -16,6 +16,7 @@
     "@prisma/client": "^6.1.0",
     "canvas-confetti": "^1.9.4",
     "clsx": "^2.1.1",
+    "googleapis": "^174.0.1",
     "html5-qrcode": "^2.3.8",
     "next": "^14.2.20",
     "qrcode": "^1.5.4",

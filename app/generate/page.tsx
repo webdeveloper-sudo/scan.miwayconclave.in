@@ -30,6 +30,7 @@ export default function GeneratePage() {
     email: '',
     organization: '',
     designation: '',
+    customFields: {} as any,
   });
 
   // Saved Participant output after verification
@@ -49,6 +50,7 @@ export default function GeneratePage() {
         email: parsed.email,
         organization: parsed.organization,
         designation: parsed.designation,
+        customFields: parsed.customFields || {},
       });
     }
   };
@@ -166,12 +168,12 @@ export default function GeneratePage() {
                 rows={4}
                 value={rawPastedText}
                 onChange={handleSheetPasteChange}
-                placeholder="Just paste the Google Sheet row"
-                className="w-full rounded-2xl bg-slate-950 border border-slate-700/80 p-4 text-slate-100 placeholder-slate-500 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 font-mono text-sm resize-y"
+                placeholder="Paste row here. E.g.: 14/08/2026 10:00:00&#9;Self&#9;Rahul Sharma&#9;Senior Developer&#9;TechCorp&#9;9876543210&#9;Tamil Nadu&#9;Chennai&#9;rahul@example.com&#9;linkedin-url&#9;facebook-url&#9;instagram-url&#9;Delegate&#9;Gold&#9;Veg&#9;UTR123456&#9;1000"
+                className="w-full rounded-2xl bg-slate-950 border border-slate-700/80 p-4 text-slate-100 placeholder-slate-500 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 font-mono text-xs resize-y"
               />
 
-              <p className="text-xs text-slate-400">
-                Tip: Copy any row directly from Google Sheets (Ctrl+C) and paste it into the box. The parser will extract Name, Phone, Email, Organization, and Designation automatically.
+              <p className="text-xs text-slate-400 leading-relaxed">
+                Tip: Copy any row directly from the registration Google Sheet (columns: Timestamp, regType, name, designation, institution, phone, state, district, email, etc.) and paste it here. The parser will extract the key details automatically and save the rest under custom fields.
               </p>
             </div>
           </div>

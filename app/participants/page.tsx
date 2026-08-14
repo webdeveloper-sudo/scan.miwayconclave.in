@@ -41,6 +41,11 @@ export default function ParticipantsPage() {
   const [isImporting, setIsImporting] = useState<boolean>(false);
   const [importStatus, setImportStatus] = useState<string>('');
 
+  // Live Sync Modal State
+  const [isSyncModalOpen, setIsSyncModalOpen] = useState<boolean>(false);
+  const [isSyncing, setIsSyncing] = useState<boolean>(false);
+  const [syncStatus, setSyncStatus] = useState<{ success: boolean; message: string } | null>(null);
+
   const fetchParticipants = async () => {
     try {
       setLoading(true);
@@ -58,6 +63,28 @@ export default function ParticipantsPage() {
       console.error('Failed to fetch participants:', err);
     } finally {
       setLoading(false);
+    }
+  };
+
+  const handleSyncGoogleSheet = async () => {
+    try {
+      setIsSyncing(true);
+      setSyncStatus(null);
+      const res = await fetch('/api/sheets/sync', { method: 'POST' });
+      const data = await res.json();
+      
+      setSyncStatus({ success: data.success, message: data.message });
+      
+      if (data.success) {
+        fetchParticipants();
+      }
+    } catch (err: any) {
+      setSyncStatus({
+        success: false,
+        message: err.message || 'An error occurred during sheet synchronization.',
+      });
+    } finally {
+      setIsSyncing(false);
     }
   };
 
@@ -182,6 +209,15 @@ export default function ParticipantsPage() {
             >
               <FontAwesomeIcon icon={faPaste} className="h-4 w-4 text-indigo-400" />
               <span>Import Sheet Rows</span>
+            </button>
+
+            {/* Live Sync Button */}
+            <button
+              onClick={() => setIsSyncModalOpen(true)}
+              className="flex items-center space-x-2 px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-800 hover:bg-slate-800 text-slate-200 text-sm font-semibold transition-all"
+            >
+              <FontAwesomeIcon icon={faSync} className={`h-4 w-4 text-indigo-400 ${isSyncing ? 'animate-spin' : ''}`} />
+              <span>Sync Live Sheet</span>
             </button>
 
             {/* Export CSV Button */}
@@ -473,6 +509,60 @@ export default function ParticipantsPage() {
                   className="px-6 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold shadow-lg shadow-indigo-600/30"
                 >
                   {isImporting ? 'Processing Sheet...' : 'Import Dataset'}
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* Google Sheets Sync Modal */}
+        {isSyncModalOpen && (
+          <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4">
+            <div className="w-full max-w-md rounded-3xl bg-slate-900 border border-slate-800 p-6 space-y-4 shadow-2xl">
+              <h3 className="text-xl font-bold text-white flex items-center space-x-2">
+                <FontAwesomeIcon icon={faSync} className={`h-5 w-5 text-indigo-400 ${isSyncing ? 'animate-spin' : ''}`} />
+                <span>Live Google Sheet Sync</span>
+              </h3>
+              <p className="text-xs text-slate-400 leading-relaxed">
+                Connect and synchronize your local PostgreSQL database with the registered Google Sheet:
+                <br />
+                <a 
+                  href="https://docs.google.com/spreadsheets/d/15g9tzSwQ4rAzFXfzbfIUTHtwKn1plaNUqJ7RxSvEZo0/edit#gid=647219986" 
+                  target="_blank" 
+                  rel="noreferrer"
+                  className="text-indigo-400 hover:underline font-semibold block mt-1"
+                >
+                  Open Google Sheet ↗
+                </a>
+              </p>
+
+              {syncStatus && (
+                <div className={`p-4 rounded-2xl text-xs space-y-2 border ${
+                  syncStatus.success 
+                    ? 'bg-emerald-500/10 border-emerald-500/30 text-emerald-300' 
+                    : 'bg-rose-500/10 border-rose-500/30 text-rose-300'
+                }`}>
+                  <p className="font-bold">{syncStatus.success ? 'Sync Successful!' : 'Sync Failed'}</p>
+                  <p className="leading-relaxed">{syncStatus.message}</p>
+                </div>
+              )}
+
+              <div className="flex justify-end space-x-3 pt-2">
+                <button
+                  onClick={() => {
+                    setIsSyncModalOpen(false);
+                    setSyncStatus(null);
+                  }}
+                  className="px-4 py-2 rounded-xl bg-slate-800 text-slate-300 text-sm font-semibold hover:bg-slate-700 transition"
+                >
+                  Close
+                </button>
+                <button
+                  onClick={handleSyncGoogleSheet}
+                  disabled={isSyncing}
+                  className="px-6 py-2 rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white text-sm font-semibold shadow-lg shadow-indigo-600/30 active:scale-[0.98] transition-all disabled:opacity-50"
+                >
+                  {isSyncing ? 'Syncing...' : 'Sync Now'}
                 </button>
               </div>
             </div>
