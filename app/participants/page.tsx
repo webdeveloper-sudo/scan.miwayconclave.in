@@ -19,7 +19,7 @@ import {
   faUserCheck,
   faUserClock,
   faPaste,
-} from '@fortawesome/free-solid-svg-core';
+} from '@fortawesome/free-solid-svg-icons';
 
 export default function ParticipantsPage() {
   const [participants, setParticipants] = useState<ParticipantData[]>([]);

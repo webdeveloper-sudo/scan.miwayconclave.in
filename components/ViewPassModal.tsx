@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { ParticipantData } from '@/lib/db';
 import { generateQrDataUrl, drawPassCardOnCanvas, formatDownloadFilename } from '@/lib/qr-generator';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faDownload, faXmark, faCheck, faQrcode } from '@fortawesome/free-solid-svg-core';
+import { faDownload, faXmark, faCheck, faQrcode } from '@fortawesome/free-solid-svg-icons';
 
 interface ViewPassModalProps {
   isOpen: boolean;

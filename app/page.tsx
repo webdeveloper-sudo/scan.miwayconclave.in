@@ -8,13 +8,13 @@ import {
   faUsers,
   faCamera,
   faTicket,
-  faShieldCheck,
+  faShieldHalved,
   faBolt,
   faPaste,
   faArrowRight,
   faChartPie,
   faLock,
-} from '@fortawesome/free-solid-svg-core';
+} from '@fortawesome/free-solid-svg-icons';
 
 export default function HomePage() {
   return (
@@ -25,7 +25,7 @@ export default function HomePage() {
         {/* Hero Section */}
         <div className="text-center space-y-6 max-w-3xl mx-auto pt-4">
           <div className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-indigo-500/10 via-purple-500/10 to-pink-500/10 border border-indigo-500/30 text-indigo-400 text-xs font-bold uppercase tracking-widest shadow-lg shadow-indigo-500/10">
-            <FontAwesomeIcon icon={faShieldCheck} className="h-4 w-4" />
+            <FontAwesomeIcon icon={faShieldHalved} className="h-4 w-4" />
             <span>Production Ready Event Platform</span>
           </div>
 

@@ -13,7 +13,7 @@ import {
   faExclamationTriangle,
   faShieldHalved,
   faKeyboard,
-} from '@fortawesome/free-solid-svg-core';
+} from '@fortawesome/free-solid-svg-icons';
 
 export default function ScanPage() {
   const [isClient, setIsClient] = useState<boolean>(false);

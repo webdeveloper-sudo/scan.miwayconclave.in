@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { ParticipantData } from '@/lib/db';
 import { generateQrDataUrl, drawPassCardOnCanvas, formatDownloadFilename } from '@/lib/qr-generator';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faDownload, faQrcode, faCheck, faShareAlt } from '@fortawesome/free-solid-svg-core';
+import { faDownload, faQrcode, faCheck, faShareAlt } from '@fortawesome/free-solid-svg-icons';
 
 interface QRPassCardProps {
   participant: ParticipantData;

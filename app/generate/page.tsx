@@ -11,10 +11,10 @@ import {
   faUserPlus,
   faCheckCircle,
   faQrcode,
-  faSparkles,
+  faWandMagicSparkles,
   faSpinner,
   faFileLines,
-} from '@fortawesome/free-solid-svg-core';
+} from '@fortawesome/free-solid-svg-icons';
 
 export default function GeneratePage() {
   const [activeTab, setActiveTab] = useState<'SHEET_PASTE' | 'MANUAL_FORM'>('SHEET_PASTE');
@@ -181,7 +181,7 @@ export default function GeneratePage() {
         <div className="p-6 sm:p-8 rounded-3xl bg-slate-900 border border-slate-800 shadow-xl space-y-6">
           <div className="border-b border-slate-800 pb-4">
             <h2 className="text-lg font-bold text-white flex items-center space-x-2">
-              <FontAwesomeIcon icon={faSparkles} className="h-4 w-4 text-indigo-400" />
+              <FontAwesomeIcon icon={faWandMagicSparkles} className="h-4 w-4 text-indigo-400" />
               <span>Participant Details Verification</span>
             </h2>
             <p className="text-xs text-slate-400">

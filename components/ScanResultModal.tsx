@@ -10,7 +10,7 @@ import {
   faXmark,
   faArrowRight,
   faClock,
-} from '@fortawesome/free-solid-svg-core';
+} from '@fortawesome/free-solid-svg-icons';
 
 interface ScanResultModalProps {
   isOpen: boolean;

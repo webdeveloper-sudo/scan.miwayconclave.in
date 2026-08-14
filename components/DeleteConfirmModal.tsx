@@ -1,7 +1,7 @@
 'use client';
 
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faExclamationTriangle, faTrash, faXmark } from '@fortawesome/free-solid-svg-core';
+import { faExclamationTriangle, faTrash, faXmark } from '@fortawesome/free-solid-svg-icons';
 
 interface DeleteConfirmModalProps {
   isOpen: boolean;
