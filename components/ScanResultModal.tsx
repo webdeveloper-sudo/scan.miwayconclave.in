@@ -6,7 +6,6 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import {
   faCheckCircle,
   faExclamationTriangle,
-  faUserCheck,
   faXmark,
   faArrowRight,
   faClock,
@@ -85,50 +84,61 @@ export default function ScanResultModal({
   const isAlreadyMarked = status === 'ALREADY_MARKED';
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4">
-      <div className="w-full max-w-md overflow-hidden rounded-3xl bg-slate-900 border border-slate-800 shadow-2xl animate-in fade-in zoom-in duration-200">
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 backdrop-blur-md p-4 animate-in fade-in duration-150">
+      <div className="w-full max-w-md overflow-hidden rounded-3xl glass-card border border-white/20 shadow-2xl">
         {/* Animated Countdown Progress Bar */}
-        <div className="h-1.5 w-full bg-slate-800 overflow-hidden">
+        <div className="h-1.5 w-full bg-slate-900 overflow-hidden">
           <div
-            className="h-full bg-gradient-to-r from-emerald-500 to-indigo-500 transition-all duration-1000 ease-linear"
+            className="h-full bg-gradient-to-r from-[#2E7D32] via-[#2196F3] to-[#E65100] transition-all duration-1000 ease-linear"
             style={{ width: `${(timeLeft / 3) * 100}%` }}
           />
         </div>
 
-        <div className="p-6 space-y-6 text-center">
+        <div className="p-6 space-y-5 text-center">
           {/* Header Status Badge */}
-          <div className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 font-bold text-sm">
+          <div
+            className={`inline-flex items-center space-x-2 px-4 py-1.5 rounded-full text-xs font-bold ${
+              isAlreadyMarked
+                ? 'bg-[#E65100]/20 text-[#FF9800] border border-[#E65100]/40'
+                : 'bg-[#2E7D32]/20 text-[#4CAF50] border border-[#2E7D32]/40'
+            }`}
+          >
             <FontAwesomeIcon
               icon={isAlreadyMarked ? faExclamationTriangle : faCheckCircle}
-              className={`h-4 w-4 ${isAlreadyMarked ? 'text-amber-400' : 'text-emerald-400'}`}
+              className="h-4 w-4"
             />
-            <span>{isAlreadyMarked ? 'Already Checked-In' : 'Passed / Registered'}</span>
+            <span>{isAlreadyMarked ? 'Already Checked In' : 'Attendance Verified'}</span>
           </div>
 
           {/* Participant Information Display */}
-          <div className="space-y-2">
-            <h2 className="text-2xl font-bold text-white tracking-tight">{participant.name}</h2>
-            <p className="text-lg font-mono font-medium text-slate-300">{participant.mobile}</p>
+          <div className="space-y-1.5">
+            <h2 className="text-2xl font-extrabold text-white tracking-tight">
+              {participant.name}
+            </h2>
+            <p className="text-base font-mono font-medium text-[#90CAF9]">{participant.mobile}</p>
             {participant.organization && (
-              <p className="text-sm font-semibold text-indigo-400">{participant.organization}</p>
+              <p className="text-xs font-semibold text-slate-300">
+                {participant.designation ? `${participant.designation} • ` : ''}
+                {participant.organization}
+              </p>
             )}
             {message && <p className="text-xs text-slate-400 pt-1">{message}</p>}
           </div>
 
           {/* 3-Second Auto-close Indicator */}
-          <div className="flex items-center justify-center space-x-2 text-xs font-medium text-slate-400 bg-slate-950/50 py-2 rounded-xl border border-slate-800">
-            <FontAwesomeIcon icon={faClock} className="h-3.5 w-3.5 text-indigo-400 animate-pulse" />
+          <div className="flex items-center justify-center space-x-2 text-xs font-medium text-slate-300 bg-[#050E1A] py-2 rounded-xl border border-white/10">
+            <FontAwesomeIcon icon={faClock} className="h-3.5 w-3.5 text-[#FF9800] animate-pulse" />
             <span>
-              Auto-marking attendance in <strong className="text-white">{timeLeft}s</strong>...
+              Auto-advancing in <strong className="text-white font-bold">{timeLeft}s</strong>...
             </span>
           </div>
 
           {/* Action Buttons */}
-          <div className="grid grid-cols-2 gap-4 pt-2">
+          <div className="grid grid-cols-2 gap-3 pt-1">
             {/* Reject Button */}
             <button
               onClick={handleReject}
-              className="flex items-center justify-center space-x-2 py-3 px-4 rounded-xl border border-rose-500/30 bg-rose-500/10 text-rose-400 hover:bg-rose-500/20 font-semibold text-sm transition-all duration-150 active:scale-[0.98]"
+              className="flex items-center justify-center space-x-2 py-3 px-4 rounded-xl border border-rose-500/30 bg-rose-500/15 text-rose-300 hover:bg-rose-500/25 font-bold text-xs sm:text-sm transition-all duration-150 active:scale-[0.98]"
             >
               <FontAwesomeIcon icon={faXmark} className="h-4 w-4" />
               <span>Reject</span>
@@ -137,10 +147,10 @@ export default function ScanResultModal({
             {/* Scan Next Button */}
             <button
               onClick={handleScanNext}
-              className="flex items-center justify-center space-x-2 py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-600 to-indigo-600 hover:from-emerald-500 hover:to-indigo-500 text-white font-semibold text-sm shadow-lg shadow-emerald-600/25 transition-all duration-150 active:scale-[0.98]"
+              className="flex items-center justify-center space-x-2 py-3 px-4 rounded-xl bg-gradient-to-r from-[#2E7D32] via-[#1565C0] to-[#2196F3] hover:opacity-95 text-white font-bold text-xs sm:text-sm shadow-lg shadow-[#1565C0]/30 transition-all duration-150 active:scale-[0.98]"
             >
               <span>Scan Next</span>
-              <FontAwesomeIcon icon={faArrowRight} className="h-4 w-4" />
+              <FontAwesomeIcon icon={faArrowRight} className="h-3.5 w-3.5" />
             </button>
           </div>
         </div>

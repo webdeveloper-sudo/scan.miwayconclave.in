@@ -7,7 +7,7 @@ export async function generateQrDataUrl(qrToken: string): Promise<string> {
       width: 400,
       margin: 2,
       color: {
-        dark: '#0f172a',
+        dark: '#050E1A',
         light: '#ffffff',
       },
       errorCorrectionLevel: 'H',
@@ -28,7 +28,7 @@ export function formatDownloadFilename(name: string, mobile: string): string {
 
   const cleanMobile = (mobile || '0000000000').replace(/[^0-9]/g, '');
 
-  return `${cleanName}_${cleanMobile}.png`;
+  return `${cleanName}_${cleanMobile}_pass.png`;
 }
 
 /**
@@ -44,47 +44,47 @@ export function drawPassCardOnCanvas(
     if (!ctx) return reject('Canvas 2d context not available');
 
     const width = 600;
-    const height = 850;
+    const height = 860;
 
     canvas.width = width;
     canvas.height = height;
 
-    // Background Gradient (Dark Modern Slate & Indigo)
+    // Background Gradient (Deep Conclave Navy)
     const bgGradient = ctx.createLinearGradient(0, 0, width, height);
-    bgGradient.addColorStop(0, '#0f172a');
-    bgGradient.addColorStop(0.5, '#1e1b4b');
-    bgGradient.addColorStop(1, '#0f172a');
+    bgGradient.addColorStop(0, '#050E1A');
+    bgGradient.addColorStop(0.5, '#0A1929');
+    bgGradient.addColorStop(1, '#050E1A');
     ctx.fillStyle = bgGradient;
     ctx.fillRect(0, 0, width, height);
 
-    // Decorative Header Accent Line
+    // Decorative Header Accent Line (Cobalt -> Sky -> Saffron)
     const accentGrad = ctx.createLinearGradient(0, 0, width, 0);
-    accentGrad.addColorStop(0, '#6366f1');
-    accentGrad.addColorStop(0.5, '#a855f7');
-    accentGrad.addColorStop(1, '#ec4899');
+    accentGrad.addColorStop(0, '#1565C0');
+    accentGrad.addColorStop(0.5, '#2196F3');
+    accentGrad.addColorStop(1, '#E65100');
     ctx.fillStyle = accentGrad;
-    ctx.fillRect(0, 0, width, 12);
+    ctx.fillRect(0, 0, width, 14);
 
     // Card Outer Border
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.15)';
+    ctx.strokeStyle = 'rgba(144, 202, 249, 0.2)';
     ctx.lineWidth = 2;
     ctx.strokeRect(20, 20, width - 40, height - 40);
 
     // Header Title
     ctx.fillStyle = '#ffffff';
-    ctx.font = 'bold 28px sans-serif';
+    ctx.font = 'bold 26px Poppins, sans-serif';
     ctx.textAlign = 'center';
-    ctx.fillText('OFFICIAL EVENT PASS', width / 2, 75);
+    ctx.fillText('MIWAY CONCLAVE 2026', width / 2, 75);
 
-    ctx.fillStyle = '#94a3b8';
-    ctx.font = '14px sans-serif';
-    ctx.fillText('SCAN AT GATE ENTRANCE FOR ACCESS', width / 2, 102);
+    ctx.fillStyle = '#FF9800';
+    ctx.font = 'bold 13px Poppins, sans-serif';
+    ctx.fillText('OFFICIAL ATTENDANCE & ENTRY PASS', width / 2, 102);
 
     // Divider
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.1)';
+    ctx.strokeStyle = 'rgba(255, 255, 255, 0.12)';
     ctx.beginPath();
-    ctx.moveTo(60, 125);
-    ctx.lineTo(width - 60, 125);
+    ctx.moveTo(60, 122);
+    ctx.lineTo(width - 60, 122);
     ctx.stroke();
 
     // QR Image Card Container (White Box)
@@ -93,12 +93,12 @@ export function drawPassCardOnCanvas(
     qrImg.onload = () => {
       const qrBoxSize = 320;
       const qrBoxX = (width - qrBoxSize) / 2;
-      const qrBoxY = 150;
+      const qrBoxY = 145;
 
       // QR Box Shadow & Background
       ctx.fillStyle = '#ffffff';
-      ctx.shadowColor = 'rgba(0, 0, 0, 0.4)';
-      ctx.shadowBlur = 20;
+      ctx.shadowColor = 'rgba(0, 0, 0, 0.5)';
+      ctx.shadowBlur = 24;
       ctx.shadowOffsetY = 10;
       ctx.beginPath();
       ctx.roundRect(qrBoxX, qrBoxY, qrBoxSize, qrBoxSize, 20);
@@ -117,40 +117,43 @@ export function drawPassCardOnCanvas(
 
       // Name
       ctx.fillStyle = '#ffffff';
-      ctx.font = 'bold 32px sans-serif';
+      ctx.font = 'bold 36px Poppins, sans-serif';
       ctx.textAlign = 'center';
       ctx.fillText(participant.name || 'Participant Name', width / 2, detailsY);
 
       // Mobile
-      ctx.fillStyle = '#cbd5e1';
-      ctx.font = '20px sans-serif';
-      ctx.fillText(`Mobile: ${participant.mobile || 'N/A'}`, width / 2, detailsY + 40);
+      ctx.fillStyle = '#90CAF9';
+      ctx.font = 'bold 22px Poppins, monospace';
+      ctx.fillText(`Mobile: ${participant.mobile || 'N/A'}`, width / 2, detailsY + 38);
 
       // Organization & Designation
       if (participant.organization || participant.designation) {
-        ctx.fillStyle = '#818cf8';
-        ctx.font = 'bold 18px sans-serif';
+        ctx.fillStyle = '#e2e8f0';
+        ctx.font = 'bold 18px Poppins, sans-serif';
         const orgText = [participant.designation, participant.organization].filter(Boolean).join(' • ');
-        ctx.fillText(orgText, width / 2, detailsY + 75);
+        ctx.fillText(orgText, width / 2, detailsY + 74);
       }
 
       // Email
       if (participant.email) {
         ctx.fillStyle = '#94a3b8';
-        ctx.font = '16px sans-serif';
-        ctx.fillText(participant.email, width / 2, detailsY + 110);
+        ctx.font = '16px Poppins, sans-serif';
+        ctx.fillText(participant.email, width / 2, detailsY + 106);
       }
 
       // Unique QR Token Footer Badge
-      const footerY = 760;
-      ctx.fillStyle = 'rgba(255, 255, 255, 0.06)';
+      const footerY = 765;
+      ctx.fillStyle = 'rgba(21, 101, 192, 0.2)';
+      ctx.strokeStyle = 'rgba(33, 150, 243, 0.4)';
+      ctx.lineWidth = 1;
       ctx.beginPath();
-      ctx.roundRect(80, footerY - 25, width - 160, 45, 12);
+      ctx.roundRect(60, footerY - 24, width - 120, 48, 12);
       ctx.fill();
+      ctx.stroke();
 
-      ctx.fillStyle = '#a5b4fc';
-      ctx.font = 'bold 14px monospace';
-      ctx.fillText(`PASS ID: ${participant.qrToken || 'INVALID-PASS'}`, width / 2, footerY + 3);
+      ctx.fillStyle = '#90CAF9';
+      ctx.font = 'bold 18px monospace';
+      ctx.fillText(`PASS TOKEN: ${participant.qrToken || 'INVALID-PASS'}`, width / 2, footerY + 5);
 
       resolve();
     };

@@ -1,0 +1,1779 @@
+seed users without duplicates --- Timestamp
+regType
+name
+designation
+institution
+phone
+state
+district
+email
+linkedin
+facebook
+instagram
+category
+tier
+dietary
+utr
+totalAmount
+7/29/2026 23:13:17
+individual
+Mugilan Venkaesan
+Proprietor
+CYCLOPS Systems
+9499922651
+Tamil Nadu
+Tiruvallur
+info@cyclopssystems.co.in
+[linkedin.com/in/mugilan-venkatesan-a0606a1a8](http://linkedin.com/in/mugilan-venkatesan-a0606a1a8)
+[https://www.facebook.com/CyclopsSystems/](https://www.facebook.com/CyclopsSystems/)
+[https://www.instagram.com/cyclopssystems/](https://www.instagram.com/cyclopssystems/)
+EdTech / Industry
+Early Bird — ₹999 + GST
+Vegetarian
+621040314656
+1179
+8/3/2026 11:04:18
+Dr N. Santhosh Kumar
+Dean Academics
+Indian Public school group of Institutions
+9900966221
+Karnataka
+BENGALURU URBAN
+ns2007kumar@gmail.com
+ns2007 kumar@ gmail.com
+School Leader / Principal
+Vegetarian
+8/4/2026 12:55:07
+Vidhyalakshmi
+Principal
+Alphabetz international preschool, T.C koot road
+9047421465
+Tamil Nadu
+Villupuram
+primaryeducationtckootroad@gmail.com
+alphabetz_tckootroad
+School Leader / Principal
+Non-Vegetarian
+8/4/2026 13:07:57
+Mathuri priya S
+Correspondence
+Happy Kidz pre- primary school
+9500247186
+Puducherry
+Puducherry
+mathuripriya21031989@gmail.com
+Happy Kidz pre-primary school
+School Leader / Principal
+Vegetarian
+8/4/2026 14:21:59
+Sivachandran S
+Principal
+VIVEKANANDA VIDYALAYAM SR sec school PAUNDAMANGALAM NAMAKKAL
+8940405140
+Tamil Nadu
+NAMAKKAL
+sssivachandru@gmail.com
+pandamangalamvivekanandacbse18
+School Leader / Principal
+Non-Vegetarian
+8/5/2026 10:17:18
+Dr. K. PRANAVAN
+Principal
+AKSHARDHAM Central school
+7904567492
+Tamil Nadu
+Villupuram
+avprincipalpranavan@gmail.com
+[Pranavan.lindedin.com](http://Pranavan.lindedin.com)
+Pranavan
+School Leader / Principal
+Vegetarian
+8/5/2026 11:20:48
+Dr. G. Emerson Robin
+Director
+John Dewey Groups of Institution
+9865546688
+Tamil Nadu
+Villupuram
+emersonrobin.g@gmail.com
+emersonrobin.g
+emersonrobin.g
+emersonrobin.g
+Trustee / Management
+Non-Vegetarian
+8/5/2026 12:41:02
+Aanipon V
+Principal
+K G Vidhyasharam CBSE School
+9791473796
+Tamil Nadu
+Villupuram
+kgvidhyashram@gmail.com
+kgvidhyasharam
+School Leader / Principal
+Vegetarian
+8/5/2026 14:54:22
+D.Narendiran
+Principal
+Sri Vidhya Vikas Matric Hr Sec School
+9787189289
+Tamil Nadu
+Villupuram
+naresh25indya@gmail.com
+svvms gingee
+School Leader / Principal
+Non-Vegetarian
+8/5/2026 16:50:01
+Mrs. Josephine L
+Principal
+Delta Public school KOOTHANALLUR
+9626542716
+Tamil Nadu
+Thiruvarur
+josyfihm@gmail.com
+Josyfihm@gmail.com
+School Leader / Principal
+Non-Vegetarian
+8/5/2026 17:27:08
+Dr. Vivek K P
+HR Manager
+Gubbachi Learning Community
+7349587307
+Karnataka
+BENGALURU
+vivek@gubbachi.org.in
+[https://www.linkedin.com/in/dr-vivek-k-p-10879a238/](https://www.linkedin.com/in/dr-vivek-k-p-10879a238/)
+@v_4ek
+EdTech / Industry
+Non-Vegetarian
+8/5/2026 17:43:13
+Ashwin C
+Teacher
+One World International School
+9995129808
+Karnataka
+BENGALURU
+ashwinchangoth@gmail.com
+[https://www.linkedin.com/in/ashwin-c-54b427217/](https://www.linkedin.com/in/ashwin-c-54b427217/)
+@_ashwi_
+Teacher / Educator
+Non-Vegetarian
+8/5/2026 21:34:21
+Richa Suresh
+Teacher
+Gubbachi Learning Community
+7736599512
+Karnataka
+BENGALURU
+arappura.richa@gmail.com
+[https://www.linkedin.com/in/richa-suresh-821a1b319/](https://www.linkedin.com/in/richa-suresh-821a1b319/)
+Teacher / Educator
+Non-Vegetarian
+8/5/2026 22:17:45
+Tamilselvi R
+Correspondent
+Chanakya Shiksha Mandir -International school
+9942395550
+Tamil Nadu
+PUDUKKOTTAI
+stp522015@gmail.com
+Tamilselvi Selvakumar
+School Leader / Principal
+Vegetarian
+8/6/2026 9:19:46
+A.T.S. SUDHAGAR
+CORESPONDENT
+ATS Matric. Hr. Sec. School
+9865577777
+Tamil Nadu
+Mayiladuthurai
+atsschool@gmail.com
+[facebook.com/ATSSchoolMyl](http://facebook.com/ATSSchoolMyl)
+@ats_matric_school
+School Leader / Principal
+Non-Vegetarian
+8/6/2026 10:01:33
+Dr.YASMEEN ILYAS
+VICE CHAIRWOMEN
+OXFORD ENGLISH SCHOOL (CBSE)
+7373030419
+Tamil Nadu
+CUDDALORE
+oxfordescdm@gmail.com
+[https://www.facebook.com/oxfordescdm](https://www.facebook.com/oxfordescdm)
+[https://www.instagram.com/oxfordenglishschool2012/?hl=en](https://www.instagram.com/oxfordenglishschool2012/?hl=en)
+Trustee / Management
+Non-Vegetarian
+8/6/2026 10:30:10
+Dr.D.Maveermull chordia
+Founder
+Lakshmi chordia memorial school
+9488810977
+Tamil Nadu
+Cuddalore
+principal@lakhmsichordia.com
+Lakshmichordia
+School Leader / Principal
+Vegetarian
+8/6/2026 10:31:13
+Mr. Muthusaravanan G
+Correspondent
+Saraswathi Central School
+9894106843
+Tamil Nadu
+Villupuram
+admin@saraswathicentralschool.in
+Saraswathicentralschool
+School Leader / Principal
+Vegetarian
+8/6/2026 10:37:07
+MRS.METILDA JEYARANI
+VICE CORRESPONDENT
+S.A.S VIDYALAYA SR.SEC.SCHOOL (CBSE)
+9787600524
+Tamil Nadu
+TRICHY
+sasvofficial2023@gmail.com
+[https://www.facebook.com/sas.vidyalaya](https://www.facebook.com/sas.vidyalaya)
+[https://www.instagram.com/sasvcbse_d.nagar_trichy?r=nametag](https://www.instagram.com/sasvcbse_d.nagar_trichy?r=nametag)
+Trustee / Management
+Non-Vegetarian
+8/6/2026 10:51:38
+ParimalaDevi
+Principal
+ShriRam Senior Secondary School
+9597610757
+Tamil Nadu
+Villupuram
+Shriramschoolomandur@gmail.com
+Shriram
+School Leader / Principal
+Vegetarian
+8/6/2026 11:08:44
+MR.EUGIN EFRAM FRANGO S
+ADMINISTRATIVE OFFICER
+S.A.S VIDYALAYA SR.SEC.SCHOOL (CBSE)
+8940000523
+Tamil Nadu
+TRICHY
+sasvofficial2023@gmail.com
+[https://www.facebook.com/sas.vidyalaya](https://www.facebook.com/sas.vidyalaya)
+[https://www.instagram.com/sasvcbse_d.nagar_trichy?r=nametag](https://www.instagram.com/sasvcbse_d.nagar_trichy?r=nametag)
+Trustee / Management
+Non-Vegetarian
+8/6/2026 11:11:24
+Kavitha Sinnassamy
+Principal
+The School
+9944601110
+Tamil Nadu
+Cuddalore
+kavi.sinnassamy@gmail.com
+thematricrsecschool.cdm
+School Leader / Principal
+Non-Vegetarian
+8/6/2026 11:11:27
+MR.VIJAY
+TEACHER
+S.A.S VIDYALAYA SR.SEC.SCHOOL (CBSE)
+8940000524
+Tamil Nadu
+TRICHY
+sasvofficial2023@gmail.com
+[https://www.facebook.com/sas.vidyalaya](https://www.facebook.com/sas.vidyalaya)
+[https://www.instagram.com/sasvcbse_d.nagar_trichy?r=nametag](https://www.instagram.com/sasvcbse_d.nagar_trichy?r=nametag)
+Teacher / Educator
+Non-Vegetarian
+8/6/2026 11:41:03
+RAMA SANKARANARAYANAN
+Principal
+VKM Vidhyalaya
+9655969990
+Tamil Nadu
+Villupuram
+vkmvidhyalaya.principal@gmail.com
+Rama Sankaranarayanan
+Vkm Vidhyalaya@facebook.com
+Vkmvidhyalaya@instagram.com
+School Leader / Principal
+Vegetarian
+8/6/2026 12:52:22
+Mrs. Arul M
+Principal
+Chanakya Matric Hr Sec.School8939485817
+8939485817
+Tamil Nadu
+Villupuram
+arulmozhipoojaaarthi@gmail.com
+Chanakya school
+School Leader / Principal
+Non-Vegetarian
+8/6/2026 13:15:45
+Maha abirami
+Principal
+Esaki Vidyaashram
+9524343819
+Tamil Nadu
+Tenkasi
+chitraabirami13@gmail.com
+@mahaabirami
+School Leader / Principal
+Vegetarian
+8/6/2026 13:52:24
+MR. HEBRON JEEVAKANI S
+PRINCIPAL
+SRI SAI RAM PUBLIC SCHOOL
+9600147305
+Tamil Nadu
+VILLUPURAM
+sspsjayan@gmail.com
+sairam_school
+School Leader / Principal
+Non-Vegetarian
+8/6/2026 14:00:59
+MRS. HINDUMATHI M
+ACADEMIC COORDINATOR
+SRI SAI RAM PUBLIC SCHOOL
+9994851034
+Tamil Nadu
+VILLUPURAM
+eunice.hebron@gmail.com
+sairam_school
+Academic Coordinator / HOD
+Non-Vegetarian
+8/6/2026 15:20:02
+Kasinathan GR
+Vice principal
+St Joseph of cluny school tindivanam
+9677402128
+Tamil Nadu
+Villupuram
+kasi2611@gmail.com
+Sjctindivanam
+School Leader / Principal
+Non-Vegetarian
+8/6/2026 15:21:48
+Gopinath
+Admin coordinator
+St Joseph of cluny school tindivanam
+9629833003
+Tamil Nadu
+Villupuram
+gopinath08523@gmail.com
+sjctindivanam
+Teacher / Educator
+Non-Vegetarian
+8/6/2026 16:45:06
+Sakthi priyanS
+Correspondent
+Shree mother vidhyasharam school
+9629981042
+Tamil Nadu
+Tindivanam
+shreemothercbse@gmail.com
+Shreemother
+School Leader / Principal
+Non-Vegetarian
+8/6/2026 16:46:55
+Yuvansri
+Faculty
+Sree mother vidhyasharam
+8870751953
+Tamil Nadu
+Tindivanam
+shreemothercbse@gmail.com
+Shreemother
+Teacher / Educator
+Non-Vegetarian
+8/6/2026 17:49:43
+MR. PALANI K
+SCHOOL MANAGER
+SRI SAI RAM PUBLIC SCHOOL
+9003876909
+Tamil Nadu
+VILLUPURAM
+arthipalani@gmail.com
+sairam_school
+Trustee / Management
+Non-Vegetarian
+8/6/2026 17:56:07
+MR ARULAZHAGAN
+OFFICE ADMIN
+SRI SAI RAM PUBLIC SCHOOL
+9786346473
+Tamil Nadu
+VILLUPURAM
+arulbalaji86@gmail.com
+sairam_school
+Trustee / Management
+Non-Vegetarian
+8/6/2026 22:11:35
+Gokul Das
+Teacher
+Gubbachi Learning Community
+8891236317
+Karnataka
+Bangalore
+gokugokuldas939@gmail.com
+[https://www.linkedin.com/in/gokul-das-a55783345/](https://www.linkedin.com/in/gokul-das-a55783345/)
+Teacher / Educator
+Non-Vegetarian
+8/6/2026 22:26:16
+Sisira C V
+Lecturer
+Krupanidhi Group of Institutions
+7907217753
+Karnataka
+Bangalore
+sisiracv7596@gmail.com
+[https://www.linkedin.com/in/sisira-sisu-4135b6315/](https://www.linkedin.com/in/sisira-sisu-4135b6315/)
+Teacher / Educator
+Non-Vegetarian
+8/7/2026 5:21:06
+Dr. N. Vennila
+Principal
+Vidyaa Vikas Educational Institutions
+8248861902
+Tamil Nadu
+Pudukkottai
+pinkstar.vl@gmail.com
+n. vennila 1981
+School Leader / Principal
+Non-Vegetarian
+8/7/2026 6:46:18
+Veena A M
+Teacher
+Gnana Jyothi school and PU college
+9972940818
+Karnataka
+Chikkaballapur
+babuveenasohan@gmail.com
+babuveenasohan
+Teacher / Educator
+Vegetarian
+8/7/2026 11:08:18
+Tamizhkalaiarasi K
+Principal
+S. P. N Matric Hr Sec School, VPM
+8110848183
+Tamil Nadu
+Villupuram
+kalai255@gmail.com
+spnmhsschool
+School Leader / Principal
+Non-Vegetarian
+8/7/2026 11:10:34
+Mrs. M. JAYASANTHI
+Headmistress
+SRGDS MATRICULATION SCHOOL
+9487853992
+Tamil Nadu
+Tiruvannamalai
+srgdsnursery@gmail.com
+[srgdsmatriculation.in](http://srgdsmatriculation.in)
+Srgds Matriculation Tiruvannamalai
+srgds_schools
+School Leader / Principal
+Vegetarian
+8/7/2026 11:19:37
+CLARA RUVIN R
+HOD
+MOUNT ST. JOSEPH MATRIC HOGHER SECONDARY SCHOOL
+9092256984
+Tamil Nadu
+TIRUVANNAMALAI
+claramount24@gmail.com
+clararuvin r
+cynrajwils
+Researcher / Academician
+Non-Vegetarian
+8/7/2026 11:23:45
+SHAKILA G
+P.G. ASST.
+MOUNT ST. JOSEPH MATRIC HOGHER SECONDARY SCHOOL
+9940957907
+Tamil Nadu
+TIRUVANNAMALAI
+shakilapazhani74@gmail.com
+shakila_pazhani
+Teacher / Educator
+Non-Vegetarian
+8/7/2026 11:26:34
+Mrs. B. VITHYALAKSHMI
+Vice Secretary
+SRGDS MATRICULATION SCHOOL
+7708315065
+Tamil Nadu
+Tiruvannamalai
+srgdsnursery@gmail.com
+[srgdsmatriculation.in](http://srgdsmatriculation.in)
+Srgds Matriculation Tiruvannamalai
+srgds_schools
+Academic Coordinator / HOD
+Vegetarian
+8/7/2026 11:29:32
+Mr. Ramu T
+Principal
+ES Lords International
+9962238196
+Tamil Nadu
+Villupuram
+vptacademy@gmail.com
+eslordschool
+School Leader / Principal
+Vegetarian
+8/7/2026 11:40:06
+R. Megala
+Principal
+SRGDS Matric Hr Sec vadaandapattu Tiruvannamalai.
+9487046154
+Tamil Nadu
+Tiruvannamalai
+srgdsmatric@gmail.com
+[https://www.instagram.com/srgds_official?igsh=MWRrMXk2OWlrOXU0MA==](https://www.instagram.com/srgds_official?igsh=MWRrMXk2OWlrOXU0MA==)
+School Leader / Principal
+Vegetarian
+8/7/2026 12:00:21
+M.DeepaJothi
+Teacher
+SRGDS Matric Hr Sec school, vadaandapattu, Tiruvannamalai
+8220091107
+Tamil Nadu
+Tiruvannamalai
+srgdsorg@gmail.com
+[https://www.instagram.com/srgds_official?igsh=MWRrMXk2OWlrOXU0MA==](https://www.instagram.com/srgds_official?igsh=MWRrMXk2OWlrOXU0MA==)
+Teacher / Educator
+Vegetarian
+8/7/2026 12:19:48
+Jaseeb K Das
+Teacher
+The Indian Public School
+9061878183
+Tamil Nadu
+Salem
+jaseebkdas1@gmail.com
+[https://www.linkedin.com/in/jaseeb-k-das-22348b167/](https://www.linkedin.com/in/jaseeb-k-das-22348b167/)
+School Leader / Principal
+Vegetarian
+8/7/2026 12:21:41
+Muhammad Muhsin
+Teacher
+Gubbachi Learning Community
+9947592911
+Karnataka
+Bangalore
+muhsinvp333@gmail.com
+[https://www.linkedin.com/in/muhammad-muhsin-671761255/](https://www.linkedin.com/in/muhammad-muhsin-671761255/)
+School Leader / Principal
+Non-Vegetarian
+8/7/2026 12:34:52
+P. SARALA
+PRINCIPAL
+ROOTS INTERNATIONAL SCHOOL
+9688527220
+Tamil Nadu
+CUDDALORE
+rootsschool1516@gmail.com
+[rootsschool.co.in](http://rootsschool.co.in)
+rootsschoolcuddalore/ Roots International School
+@rootsschoolcuddalore
+School Leader / Principal
+Vegetarian
+8/7/2026 12:46:11
+Dr.T.nasian gregory
+Principal
+St Joseph matriculation school
+9345623496
+Tamil Nadu
+Cuddalore
+tnasyg@gmail.com
+St Joseph school
+School Leader / Principal
+Non-Vegetarian
+8/7/2026 12:48:21
+Dr.suresh rajan
+Faculty
+St Joseph matriculation school
+9698835888
+Tamil Nadu
+Cuddalore
+sureshrajan@gmail.com
+St Joseph school
+School Leader / Principal
+Non-Vegetarian
+8/7/2026 13:19:57
+sambath kumar stalin
+Principal
+CK SCHOOL OF PROGRESSIVE EDUCATION
+8973056753
+Tamil Nadu
+CUDDALORE
+ssambathkumar1015@gmail.com
+CK school of progressive Education
+@ckschoolofprogressiveeducation
+School Leader / Principal
+Non-Vegetarian
+8/7/2026 13:38:06
+Mr. Karthiyaraj S
+Correspondent
+V.E.T Vidayaa Mandir CBSE
+9843810011
+Tamil Nadu
+Villupuram
+vetvm2014@gmail.com
+V.e.t_cbse_school
+School Leader / Principal
+Non-Vegetarian
+8/7/2026 15:49:51
+Gunaseelan Ravindran
+CEO/Co-Founder
+Kalam Institute for Technical Education
+9176168647
+Tamil Nadu
+Chennai
+info.kiterobotics@gmail.com
+[https://www.linkedin.com/in/guna-seelan-5320b6180?utm_source=share_via&utm_content=profile&utm_medium=member_android](https://www.linkedin.com/in/guna-seelan-5320b6180?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+[https://www.instagram.com/kite_robotics?igsh=MWxoeWZhd3cxbjBjeQ==](https://www.instagram.com/kite_robotics?igsh=MWxoeWZhd3cxbjBjeQ==)
+EdTech / Industry
+Non-Vegetarian
+8/7/2026 16:16:41
+Suchitra K
+Correspondent
+Kamatchi shanmugam matriculation school
+9894488266
+Tamil Nadu
+Cuddalore
+1920ksms@gmail.com
+Kamatchischool
+School Leader / Principal
+Non-Vegetarian
+8/7/2026 19:10:21
+S NEELAVATHI
+Others
+10th
+8015485723
+Tamil Nadu
+No
+nilanila0427@gmail.com
+Nila nila
+No
+No
+Other
+Vegetarian
+8/8/2026 0:41:16
+Chandru
+Chandru
+Chandru
+8825735932
+Chandigarh
+Chandru
+c58961452@gmail.com
+Cjandru
+Chandru
+Chandru
+Researcher / Academician
+Jain
+8/8/2026 10:42:42
+Mr. Ravivarman B
+Correspondent
+Sri Vijayalakshmi Matric Hr Sec School
+9994558344
+Tamil Nadu
+Villupuram
+svlschool85@gmail.com
+Svlschool
+School Leader / Principal
+Non-Vegetarian
+8/8/2026 10:47:42
+Dr. Damodaran
+Principal
+Golden Gate Global School
+9360493054
+Tamil Nadu
+Ariyalur
+media.aggs@gmail.com
+[facebook.com/goldengateglobalschool](http://facebook.com/goldengateglobalschool)
+School Leader / Principal
+Non-Vegetarian
+8/8/2026 11:49:36
+Ayyappan .P
+Correspondent
+Green tech matriculation school
+9443322943
+Tamil Nadu
+Cuddalore
+gtmhsschool@gmail.com
+Green tech school
+School Leader / Principal
+Non-Vegetarian
+8/8/2026 12:23:22
+Mrs. Saroja P
+Vice Principal
+Ramco vidhya Mandir
+9095946359
+Tamil Nadu
+Ariyalur
+vidyamandirary@gmail.com
+@vidyamandirariyalur
+@vidyamandirariyalur
+Academic Coordinator / HOD
+Non-Vegetarian
+8/8/2026 12:52:01
+Mr.N. Senthil Kumar
+Principal
+Sabarmati Vidyalaya Public school
+9486061755
+Tamil Nadu
+Ariyalur
+principal@sabarmathividhyalaya.com
+Facebook.com/Sabarmathi Vidhyalaya Public School
+School Leader / Principal
+Vegetarian
+8/8/2026 12:59:30
+Raju Murugesan
+Teacher
+Government High School MANALUR Sivagangai District
+7904122599
+Tamil Nadu
+Sivagangai
+murugesanr1357@gmail.com
+Facebook
+Teacher / Educator
+Non-Vegetarian
+8/8/2026 13:27:15
+Murugan M
+Correspondent
+Roots state board matriculation School
+9442832389
+Tamil Nadu
+Thiruvananthapuram
+rootsschool1516@gmail.com
+Rootsschool
+School Leader / Principal
+Vegetarian
+8/8/2026 14:47:08
+Raju Murugesan
+Teacher
+Government High School MANALUR Sivagangai District Tamilnadu
+7904122599
+Tamil Nadu
+Sivagangai
+murugesanr1357@gmail.com
+Facebook
+Teacher / Educator
+Non-Vegetarian
+8/9/2026 6:20:35
+Sathish Kumar V
+Assistant Editor
+Kalvimalar
+9894009252
+Tamil Nadu
+Chennai
+knowledge.vsk@gmail.com
+[https://www.linkedin.com/in/sathish-kumar-88993917?utm_source=share_via&utm_content=profile&utm_medium=member_android](https://www.linkedin.com/in/sathish-kumar-88993917?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+Media
+Non-Vegetarian
+8/9/2026 11:03:13
+Chitkala Shanker
+Consultant
+TVS Educational Society
+9894947883
+Tamil Nadu
+Chennai
+chitkala@tvses.org
+[https://www.linkedin.com/in/chitkala-shanker-341b74110?utm_source=share_via&utm_content=profile&utm_medium=member_android](https://www.linkedin.com/in/chitkala-shanker-341b74110?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+Researcher / Academician
+Vegetarian
+8/10/2026 10:38:52
+Mr. Pratheep Kumar
+Principal
+Pallava International CBSE School
+9841180743
+Tamil Nadu
+Cuddalore
+pallavainternationalschool@gmail.com
+Pallavainternationalschool
+School Leader / Principal
+Non-Vegetarian
+8/10/2026 10:45:36
+Mrs. Kalaiselvi G
+Principal
+VPS Matriculation school
+9486234027
+Tamil Nadu
+Villupuram
+vpsmatriculation@gmail.com
+vpsmatriculationschool
+School Leader / Principal
+Non-Vegetarian
+8/10/2026 11:04:18
+Mrs. Suchitra
+Principal
+RR Matriculation school
+8778579765
+Tamil Nadu
+Cuddalore
+rrmsstudy@gmail.com
+rrmetriculation
+School Leader / Principal
+Non-Vegetarian
+8/10/2026 11:34:50
+Mr. GnanaSekar B
+HOD
+NAAHAR PUBLIC SCHOOL
+9994111740
+Tamil Nadu
+Villupuram
+gnanasekar@gmail.com
+naaharpublicschool
+School Leader / Principal
+Non-Vegetarian
+8/10/2026 11:49:36
+Mrs. Niraimathi Selvi V
+Principal
+Sri Valli Villas alaya Cbse school
+7397770159
+Tamil Nadu
+Cuddalore
+info@srivallivilasalayaschool.com
+Sri Valli Vilas Alaya (Edify CBSE) School
+School Leader / Principal
+Non-Vegetarian
+8/10/2026 12:10:05
+Hema DK
+Principal
+Girls christian hr sec school
+9003966226
+Tamil Nadu
+Nellikuppam
+girlschritainschool@gmail.com
+Girlsschool
+School Leader / Principal
+Vegetarian
+8/10/2026 12:42:59
+Mrs. Maria lisana
+Principal
+St. Paul Public school
+6369742764
+Tamil Nadu
+Cuddalore
+stpaulcbsepanruti@gmail.com
+St Paul Public school
+Academic Coordinator / HOD
+Non-Vegetarian
+8/10/2026 12:50:52
+Balamohan Ramasamy
+Chief Executive Director
+Activity Educator
+9481422237
+Karnataka
+Bangalore Urban
+yogabala2001@gmail.com
+[https://www.LinkedIn.com/in/activityeducator/](https://www.LinkedIn.com/in/activityeducator/)
+[https://www.facebook.com/activityeducatoriscope](https://www.facebook.com/activityeducatoriscope)
+[https://www.Instagram.com/activityeducator/](https://www.Instagram.com/activityeducator/)
+Trustee / Management
+Vegan
+8/10/2026 12:59:48
+A.Sheick Sharif
+Prog lead
+Satya special school
+9791867867
+Puducherry
+Pondicherry
+sharif@satyaspecialschool.org
+www.linkedin.com/in/ a-s-sharif-a245457b
+School Leader / Principal
+Non-Vegetarian
+8/10/2026 13:04:14
+Sridhar A
+Head master
+Rathna matriculation hr sec school
+7010798405
+Tamil Nadu
+Panruti
+rathnaschool@gmail.com
+Rathnaschool
+School Leader / Principal
+Non-Vegetarian
+8/10/2026 13:07:32
+Kamala kannan
+Project lead
+Satya special school
+9087730472
+Puducherry
+Pondicherry
+kamalakannan@satyaspecialschool.org
+linkedin.com/in/kamala kannan purushothaman
+School Leader / Principal
+Non-Vegetarian
+8/10/2026 13:12:07
+S MADHU SUDHANAN
+Principal
+Balamandir Matric Hr. Sec. School
+7401999974
+Tamil Nadu
+Villupuram
+Balamandirmatricschool@gmail.com
+Madhusudhan0099
+School Leader / Principal
+Non-Vegetarian
+8/10/2026 14:17:46
+Shanmugam sundaram L
+Principal
+Sri kurinji vidhyalaya matric hr sec school
+9600664566
+Tamil Nadu
+Panruti
+kurinjischoolpanruti2010@yahoo.com
+Kurinjischool
+School Leader / Principal
+Non-Vegetarian
+8/10/2026 15:03:32
+MRS SANTHI PANDIAN
+Principal
+KRISHNASAMY MAT HR SCHOOL OL OF EXCELLENCE..
+7639675550
+Tamil Nadu
+CUDDALORE
+santhipandiansp69@gmail.com
+Santhi 69
+Santhipandian
+School Leader / Principal
+Non-Vegetarian
+8/10/2026 15:22:19
+ROMILA BEN VINCENT PAUL
+ACADEMIC COORDINATOR
+KRISHNASWAMY VIDYANIKETHAN
+6381176044
+Tamil Nadu
+CUDDALORE
+romilaben@gmail.com
+romilaben@gmail.com
+Academic Coordinator / HOD
+Non-Vegetarian
+8/10/2026 15:31:12
+VIJAYA M
+HoD
+KRISHNASAMY GROUP OF INSTITUTIONS
+9486645668
+Tamil Nadu
+CUDDALORE
+venkatdhaya77@gmail.com
+vijaya_m2026
+Researcher / Academician
+Vegetarian
+8/10/2026 15:54:11
+Bhaskar Dhanaraj
+Deputy Manager(AI & DS)
+ICT ACADEMY OF TAMIL NADU
+7305384963
+Tamil Nadu
+Chennai
+bhaskar.d@ictacademy.in
+[www.linkedin.com/in/bhaskar-dhanaraj-abaa57239](http://www.linkedin.com/in/bhaskar-dhanaraj-abaa57239)
+Bhaskar Dhanraj
+bigypirate
+EdTech / Industry
+Non-Vegetarian
+8/10/2026 15:57:54
+Mr. Gogul raj
+Correspondent
+Vivekananda Vidyalaya Public School - CBSE
+9787454464
+Tamil Nadu
+Villupuram
+vvpschool2020@gmail.com
+vvpublicschool_manampoondi
+Trustee / Management
+Non-Vegetarian
+8/10/2026 16:27:21
+Varalakshmi P
+Trainer
+ICT Academy
+7829396766
+Tamil Nadu
+Chennai
+varalakshmi.p@ictacademy.in
+[https://www.linkedin.com/in/varalakshmi-p-a57373250](https://www.linkedin.com/in/varalakshmi-p-a57373250)
+Teacher / Educator
+Non-Vegetarian
+8/11/2026 10:41:00
+Siva Kumar
+Vice principal
+Sarasu Matriculation school
+9566711379
+Tamil Nadu
+Chidambaram
+sms_cdm@yahoo.in
+Smsschoolcdm
+Academic Coordinator / HOD
+Vegetarian
+8/11/2026 10:43:15
+Kavitha M
+Corspondent
+Sarasu Matriculation School
+9894136578
+Tamil Nadu
+Chidambaram
+sms_cm@yahoo.in
+Sascdmschool
+School Leader / Principal
+Vegetarian
+8/11/2026 11:17:26
+Kalayani.s
+Senior Principal
+Edison Agoram Memorial School
+9486717850
+Tamil Nadu
+Chidambaram
+agams@hotmail.com
+Agamsschool
+School Leader / Principal
+Vegetarian
+8/11/2026 11:28:40
+Selva kumar PC
+Correspondent
+Little flower international school
+8056643351
+Tamil Nadu
+Trichy
+littleflowerkindergarden21@gmail.com
+Littleflower
+School Leader / Principal
+Vegetarian
+8/11/2026 11:48:49
+Vasantha Kavi
+Principal
+Shree Raghavendra School CBSE
+8807232843
+Tamil Nadu
+Chidambaram
+raghavendraschool2009@gmail.com
+Shree Raghavendra School
+School Leader / Principal
+Vegetarian
+8/11/2026 12:48:30
+Mahesh.S
+Corspondent
+The school
+9994489999
+Tamil Nadu
+Chidambaram
+thematrichrsecschool@gmail.com
+The school
+School Leader / Principal
+Non-Vegetarian
+8/11/2026 13:00:07
+Dr. D. Ezhilarasan
+HOD
+National Hr. Sec school Tindivanam
+9566550027
+Tamil Nadu
+Villupuram
+chemezhil@gmail.com
+ezhil.arasan.1485
+Academic Coordinator / HOD
+Non-Vegetarian
+8/11/2026 13:04:45
+Tamilarasi
+Vice principal
+Chanakya international pre school
+7339123940
+Tamil Nadu
+Trichy
+chanakyapresc@gmail.com
+Chanakaya
+School Leader / Principal
+Vegetarian
+8/11/2026 13:21:17
+Sr.sheela
+Principal
+Nirmala Matriculation hr sec school
+9655417605
+Tamil Nadu
+Chidambaram
+nirmalamatriculationhrsecscool@gnail.com
+Nirmala school
+School Leader / Principal
+Vegetarian
+8/11/2026 13:36:28
+Mr. Baptist V.
+Cordinator
+Montfort Matric Hr. Sec. School Tindivanam
+7904557899
+Tamil Nadu
+Villupuram
+montfort0514@gmail.com
+Montfort school tvn
+Academic Coordinator / HOD
+Non-Vegetarian
+8/11/2026 13:42:56
+K KIRLOSKAR BHARATHI
+PG ASST
+GHSS VELLIMEDUPETTAI
+8667246437
+Tamil Nadu
+Villupuram
+bharathi.kir@gmail.com
+Bharathinilansk
+Bharathinilansk
+Teacher / Educator
+Non-Vegetarian
+8/11/2026 13:43:11
+Dr SANKAR E
+LECTURER
+GOVERNMENT POLYTECHNIC COLLEGE
+9047408183
+Tamil Nadu
+Villupuram
+chemsankar86@gmail.com
+chemankar86@gmail.com
+Teacher / Educator
+Vegetarian
+8/11/2026 13:50:22
+Dr. P. C. SARAVANAN
+Graduate teacher
+GHS pudukaruvatchi
+8608691599
+Tamil Nadu
+VILLUPURAM
+pcsaravanan855@gmail.com
+Facebook/pcsaravanan855
+@pcsaravana855
+Teacher / Educator
+Vegetarian
+8/11/2026 14:03:36
+Renuga
+Principal
+Sri Saraswati vidyalaya
+9600853535
+Tamil Nadu
+Chidambaram
+ssvprincipal2023@gmail.com
+Ssvcdm
+School Leader / Principal
+Vegetarian
+8/11/2026 14:10:41
+GANAPATHI A
+Teacher
+AGR GOVERNMENT BOYS HR SEC SCHOOL KANDACHIPURAM
+6384307718
+Tamil Nadu
+VILLUPURAM
+ganapathirao1985@gmail.com
+ganapathirao1985@gmail.com
+Teacher / Educator
+Non-Vegetarian
+8/11/2026 14:30:50
+Dinesh kumar S
+Teacher
+Montfort Mat hr sec school
+9944125594
+Tamil Nadu
+Viluppuram
+mathsdhinesh@gmail.com
+Mathsdhinesh
+Teacher / Educator
+Non-Vegetarian
+8/11/2026 14:38:49
+Balaji Thirunavukkarasu
+Founder
+Village Technology school
+8056834037
+Tamil Nadu
+Villupuram
+balajiroboticsworld@gmail.com
+[https://www.linkedin.com/in/balaji-thirunavukkarasu-28ab28318](https://www.linkedin.com/in/balaji-thirunavukkarasu-28ab28318)
+[https://www.facebook.com/balaji.bala.54379236](https://www.facebook.com/balaji.bala.54379236)
+[https://www.instagram.com/thiru.balaji?igsh=MXNpM3FsYm8yamVtbA==](https://www.instagram.com/thiru.balaji?igsh=MXNpM3FsYm8yamVtbA==)
+EdTech / Industry
+Non-Vegetarian
+8/11/2026 14:59:01
+Tamil mani
+Corspondent
+Mangalam Matriculation Hr sec school
+9443249252
+Tamil Nadu
+Bhuvanagiri
+mangalam1981@gmail.com
+Mangalam
+School Leader / Principal
+Non-Vegetarian
+8/11/2026 15:55:27
+G. Sumathy mathiyazhagan
+Principal
+Jawahar Matriculation hr sec school
+9965490497
+Tamil Nadu
+Bhuvanagiri
+jmhssbmr@gmail.com
+Jmhss school
+School Leader / Principal
+Non-Vegetarian
+8/11/2026 16:22:48
+Shaan
+Business Consultant & AI Transformation Educator
+The Elevate
+7904566420
+Tamil Nadu
+Chennai
+letstalktoshaan@gmail.com
+[www.linkedin.com/in/connectshaan](http://www.linkedin.com/in/connectshaan)
+EdTech / Industry
+Vegetarian
+8/11/2026 16:31:44
+Jaganathan P
+Hod
+Veltech
+8608301080
+Puducherry
+Puducherry
+jaganji85@gmail.com
+Jaganthan Punniyakotti
+Academic Coordinator / HOD
+Vegetarian
+8/11/2026 17:55:42
+Ananda Kumar
+Teacher
+Montfort mat., hr. Sec school
+9952826610
+Tamil Nadu
+Villupuram
+rranandakumar82@gmail.com
+Shanmuga priyan
+School Leader / Principal
+Vegetarian
+8/11/2026 18:02:10
+ANANDA KUMAR.R
+Teacher
+Montfort mat., hr. Sec school
+9952826610
+Tamil Nadu
+Villupuram
+rranandakumar82@gmail.com
+Shanmuga priyan
+Teacher / Educator
+Non-Vegetarian
+8/11/2026 22:22:05
+PUNKODI. V
+Teacher
+Achariya bala siksha mandir, thengaithittu, Puducherry- 605004.
+9790113987
+Puducherry
+Puducherry- 605004
+selvipunkodi@gmail.com
+Instagram
+Nil
+Nil
+Teacher / Educator
+Vegetarian
+8/12/2026 9:13:39
+Ms. Rojina Mohanty
+Principal
+Aditya Birla Public School, Reddipalayam
+6370972078
+Tamil Nadu
+Ariyalur
+janumohanty2013@gmail.com
+Rojina Mohanty
+School Leader / Principal
+Non-Vegetarian
+8/12/2026 9:43:44
+Mrs. Saraswathi
+Principal
+Rainbow Matriculation school
+9789661700
+Tamil Nadu
+Villupuram
+avr.rainbowkids@gmail.com
+rainbow_school_kottakuppam
+School Leader / Principal
+Non-Vegetarian
+8/12/2026 10:38:00
+Dr. K. Venkateswaran
+Principal
+New Era senior Secondary school
+9442746448
+Tamil Nadu
+Villupuram
+venkatesh@auroville.org.in
+savidhasavi14
+School Leader / Principal
+Non-Vegetarian
+8/12/2026 10:40:56
+Dr. Andal Bhaskar
+Chief consultant
+Dr. Andal's Lakshmi Fertility Research and Laparoscopic Surgical Centre
+9360716898
+Andhra Pradesh
+Nellore
+andalbskr@gmail.com
+DrAndal Bhaskar MD Dgo
+talk_to_baby_in_the_womb
+Researcher / Academician
+Vegetarian
+8/12/2026 10:41:09
+Mr. Sunder
+Correspondent
+Anadhan Memorial Metric hr sec school
+9443379664
+Tamil Nadu
+Kullanjavadi
+andhamemomatricschl@gmail.com
+Annadhan Memorial School
+School Leader / Principal
+Vegetarian
+8/12/2026 11:06:43
+Arumai doss
+Corspondent
+JMJ Modern Matriculation School
+9445428287
+Tamil Nadu
+Kurunjipadi
+jmjmodernmetricschool@gmail.com
+Jmjmodernschool
+School Leader / Principal
+Non-Vegetarian
+8/12/2026 12:13:28
+Mrs. Yogammal
+Vice Principal
+ALM Matric Hr Sec school
+8870539754
+Tamil Nadu
+Villupuram
+yogmmal78@gmail.com
+almmatricschool
+School Leader / Principal
+Vegetarian
+8/12/2026 12:15:15
+Sugirtha Thomas
+Principal
+S. D. Eaden Matriculation hr sec school
+9965944588
+Tamil Nadu
+Vadalur
+sdedenschool@yahoo.co.in
+Sd Eaden Matriculation School
+School Leader / Principal
+Vegetarian
+8/12/2026 12:15:34
+Sofia
+Principal
+Pannai group of institutions
+8012408193
+Tamil Nadu
+Dindugal
+pannaigroupsschool@gmail.com
+Pannaigroups
+School Leader / Principal
+Non-Vegetarian
+8/12/2026 12:38:56
+T. Murugan
+Corspondent
+Sri Thambusami metric hr sec school
+7598359415
+Tamil Nadu
+Vadalur
+stmsvdl@gmail.com
+Stmsvadalur school
+School Leader / Principal
+Non-Vegetarian
+8/12/2026 12:57:28
+Manju
+Principal
+Parvarthy anugraha school
+7708380001
+Tamil Nadu
+Dindugal
+parvathyanugrahaedu@gmail.com
+Parvarthyagsc
+School Leader / Principal
+Vegetarian
+8/12/2026 13:14:29
+Mrs. Selvi发挥T
+Mrs. Selvi Ruffina T
+Principal
+Bharathiyar Matric Hr Sec school
+9943675111
+Tamil Nadu
+Villupuram
+ruffiselvi@gmail.com
+bharathiyarmatriculation
+School Leader / Principal
+Non-Vegetarian
+8/12/2026 13:42:38
+Sr.Mariya
+Principal
+St. Joseph of Cluny Public school
+8667755138
+Tamil Nadu
+Neyveli
+clunypublicschoolneyveli@gmail.com
+St Joseph Cluny public school
+School Leader / Principal
+Non-Vegetarian
+8/12/2026 13:55:45
+Mr. Srinivasan
+Vice Principal
+Chanakya Vidayasharam CBSE
+9940147043
+Tamil Nadu
+Villupuram
+chanakyacbse2018@gmail.com
+ChanakyaVidayasharam.kdr.7
+School Leader / Principal
+Non-Vegetarian
+8/12/2026 14:27:21
+ANANDA KUMAR.R
+Teacher
+Montfort mat., hr. Sec school
+9952826610
+Tamil Nadu
+Rettanai
+rranandakumar82@gmail.com
+Shanmuga priyan
+Teacher / Educator
+Vegetarian
+8/12/2026 14:56:50
+Dilipkarthik J
+Manager
+Kohinoor agencies
+9962574708
+Puducherry
+Puducherry
+jdkmjiit@gmail.com
+[https://www.linkedin.com/in/dilipkarthik/](https://www.linkedin.com/in/dilipkarthik/)
+EdTech / Industry
+Non-Vegetarian
+8/12/2026 16:10:50
+Nisha
+Principal
+Aurobana Indian school icse
+9585543919
+Tamil Nadu
+Madurai
+aurobanoim@gmail.con
+Aurobanamira
+School Leader / Principal
+Non-Vegetarian
+8/12/2026 16:32:15
+Amutha R
+Principal
+Sacred Heart Hr. Sec school
+9751718006
+Tamil Nadu
+Neyveli
+sacred.h.edu.trust@gmail.com
+Sacrehearttrustschool
+School Leader / Principal
+Non-Vegetarian
+8/12/2026 17:36:45
+Raju Murugesan
+Teacher
+Government High School MANALUR Sivagangai District Tamilnadu
+7904122599
+Tamil Nadu
+THIRUPPUVANAM SIVAGANGAI DISTRICT
+murugesanr1357@gmail.com
+Facebook
+murugesanr1357@gmail.com
+Teacher / Educator
+Non-Vegetarian
+8/12/2026 19:52:05
+SANKAR A
+Teacher
+Achariya sri sampournam vidylaya hr sec school villianur
+9047351526
+Puducherry
+Pudhucherry
+sankar.valavan@gmail.com
+Sankar vasantham
+Teacher / Educator
+Vegetarian
+8/12/2026 22:09:28
+Seenuvasan. E
+Teacher
+Chanakya vidyashram senior secondary school, marakkanam.
+9940147043
+Tamil Nadu
+Chengalpet
+seenuvasan.e2011@gmail.com
+Kadukkalur seenuvasan
+School Leader / Principal
+Non-Vegetarian
+8/13/2026 5:28:30
+PUNKODI. V
+Teacher
+Achariya bala siksha mandir, thengaithittu, Puducherry- 605004.
+9790113987
+Puducherry
+Puducherry- 605004
+selvipunkodi@gmail.com
+Instagram
+Academic Coordinator / HOD
+Vegetarian
+8/13/2026 10:42:23
+S.premalatha
+Correspondent
+Mahatma montessori school madurai
+9843153778
+Tamil Nadu
+Madurai
+mahatmaschool@23gmail.com
+Mahatmaschool
+School Leader / Principal
+Vegetarian
+8/13/2026 11:06:22
+Michal Jeeva
+Principal
+St. Dominic Savio Hr. Sec school
+9626066220
+Tamil Nadu
+Nelikuppam
+micaljeva28@gmail.com
+St Dominic
+School Leader / Principal
+Non-Vegetarian
+8/13/2026 13:31:04
+Fr. L. Peter Paul Raj
+Principal
+St. Joseph Hr.sec School (branch)
+9443074125
+Tamil Nadu
+Cuddalore Kamiyampetai
+frppr1969@gmail.com
+St Joseph school
+School Leader / Principal
+Non-Vegetarian
+8/13/2026 14:09:24
+Mrs. Usha J
+Vice Principal
+Equitas Gurukul Matric Hr Sec school
+9865146941
+Tamil Nadu
+Cuddalore
+ushaj@equitasgurukul.org
+im_chandru
+School Leader / Principal
+Non-Vegetarian
+8/13/2026 14:24:19
+Sr. Rusali
+Principal
+St. Joseph Cluny metric hr sec school
+9629481569
+Tamil Nadu
+Cuddalore, koothapakkam
+rusaliselvi26@gmail.com
+St Joseph Cluny
+School Leader / Principal
+Vegetarian
+8/13/2026 14:27:56
+Akila
+Vice principal
+Kalvi group of institutions (online/offline)
+9994376007
+Tamil Nadu
+Madurai
+kvgs@gmail.com
+Kalvigroup
+School Leader / Principal
+Non-Vegetarian
+8/13/2026 17:26:43
+R.yuvan shankar
+Gayathri
+Dr.nkvv
+6381234411
+Tamil Nadu
+Chennai
+rajeshp43442@gmail.com
+@yuvan shankar
+School Leader / Principal
+Vegetarian
+8/13/2026 18:34:08
+Divya Anand
+Correspondent
+Buddy Minds Smart School
+9884957895
+Tamil Nadu
+Tiruvarur
+buddymindsnnm@gmail.com
+[youtube.com/@Buddymindsnnm](http://youtube.com/@Buddymindsnnm)
+School Leader / Principal
+Non-Vegetarian
+8/13/2026 18:38:24
+Anand Anbazhagan
+Founder
+Buddy Minds Smart School
+9786108079
+Tamil Nadu
+Tiruvarur
+buddymindsnnm@gmail.com
+[youtube.com/@Buddymindsnnm](http://youtube.com/@Buddymindsnnm)
+School Leader / Principal
+Non-Vegetarian
+8/14/2026 9:32:25
+S Rajesh
+Manging Director
+Vasavi Education Limited
+9364631001
+Tamil Nadu
+Cuddalore
+vasukieducationltd@gmail.com
+Vasukieducationalltd
+Trustee / Management
+Non-Vegetarian
+8/14/2026 10:24:52
+Mr. Rajan R
+Correspondent
+Conifer matric school
+9443601812
+Tamil Nadu
+Villupuram
+rajanconifermatric@gmail.com
+Conifermatricschool
+School Leader / Principal
+Non-Vegetarian
+8/14/2026 10:35:25
+Mr. Ramalingam K
+Vice Principal
+Siva Sakthi Matric Hr Sec school
+6380376316
+Tamil Nadu
+Villupuram
+ramalingamkaliyaperumal22@gmail.com
+Ik_karthick_007
+School Leader / Principal
+Vegetarian
+8/14/2026 10:48:56
+Shanmugam
+Administrative officer
+Srinivasa Matriculation hr sec school
+8508852585
+Tamil Nadu
+Kolidam
+kolidamsrinivasa@gmail.com
+Srinivasa Matriculation school
+School Leader / Principal
+Vegetarian
+8/14/2026 11:17:20
+Sr. Juliet
+Correspondent
+Mount Carmel Matric hr sec school Erukkur
+8270448757
+Tamil Nadu
+Sirkali
+carmelerukkur@gmail.com
+Mount Carmel Matric school
+Teacher / Educator
+Non-Vegetarian
+8/14/2026 11:50:33
+Mrs. S.G. Sandhyia
+Principal
+Sri Ramakrishna Vidyalaya Matric Hr Sec school
+9487586004
+Tamil Nadu
+Villupuram
+principal@rkmvpm.ac.in
+Ramakrishna mission Vidyalaya
+School Leader / Principal
+Vegetarian
+8/14/2026 11:55:45
+So vaithiyanathan
+Ao
+Sm Hindu matriculation school
+9655441148
+Tamil Nadu
+Sirkali
+smhmatricschool@yahoo.com
+Smschool
+School Leader / Principal
+Vegetarian
+8/14/2026 12:16:53
+N vijay
+Principal
+Sri Gurugnanasambandar mission Matriculation school
+8608608364
+Tamil Nadu
+Sirkali Mayiladuthurai
+ezhilmalar@gmail.com
+Ezilmalar school
+School Leader / Principal
+Non-Vegetarian
+8/14/2026 13:16:03
+Anusha Marie E
+Principal
+Good samirtan public school
+9092473737
+Tamil Nadu
+Sirkali
+goodsamirtanschoolsirkali@gmail.com
+Goodsamirtan
+School Leader / Principal
+Non-Vegetarian
+8/14/2026 14:42:31
+Selvakumar K
+Correspondent
+Vaitheeswara Matriculation High School
+9443389767
+Tamil Nadu
+Mayiladuthurai
+selvakumaremail@gmail.com
+none
+School Leader / Principal
+Vegetarian
+8/14/2026 14:52:35
+Sr. Selvi
+Principal
+St. Anne's Hr Sec school
+9131367173
+Tamil Nadu
+Cuddalore
+sebastianselvi84@gmail.com
+St Anne's Hr
+School Leader / Principal
+Non-Vegetarian
+8/14/2026 15:14:34
+Mr. Rajendiran V
+Principal
+Sree Saradha vidyalaya matric Hr Sec school
+9488447377
+Tamil Nadu
+Cuddalore
+sreesaradhavidhyalaya@rediffmail.com
+sreesaradhavidhyalaya@rediffmail.com
+School Leader / Principal
+Non-Vegetarian
+8/14/2026 15:27:14
+Mrs. Vinitha Sudhagar
+Secratery
+ATS Matriculation School
+9361665656
+Tamil Nadu
+Mayiladuthurai
+atsschool.in@gmail.com
+Ats school
+School Leader / Principal
+Non-Vegetarian
+8/14/2026 15:47:20
+N. VENNILA
+Principal
+Vidyaa Vikas Educational Institutions
+824886190
+Tamil Nadu
+Pudukkottai
+pinkstar.vl@gmail.com
+n. vennila 1981
+School Leader / Principal
+Non-Vegetarian
+8/14/2026 16:02:08
+Mrs. D. Hemalata
+Principal
+Raj Vidyalaya international senior secondary school Kuttalam
+9788856457
+Tamil Nadu
+Kuttalam, Mayiladuthurai
+rajvidaylakuttalam@gmail.com
+Raj Vidyalaya
+School Leader / Principal
+Non-Vegetarian

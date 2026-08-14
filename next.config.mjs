@@ -1,6 +1,17 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
+  async rewrites() {
+    return [
+      {
+        source: '/generate-qr',
+        destination: '/generate',
+      },
+      {
+        source: '/scan',
+        destination: '/',
+      },
+    ];
+  },
 };
 
 export default nextConfig;

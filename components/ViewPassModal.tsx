@@ -56,12 +56,12 @@ export default function ViewPassModal({ isOpen, participant, onClose }: ViewPass
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4 overflow-y-auto">
-      <div className="relative w-full max-w-md rounded-3xl bg-slate-900 border border-slate-800 p-6 shadow-2xl space-y-6">
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 backdrop-blur-md p-4 overflow-y-auto">
+      <div className="relative w-full max-w-md rounded-3xl glass-card border border-white/20 p-6 shadow-2xl space-y-5">
         {/* Close Button */}
         <button
           onClick={onClose}
-          className="absolute top-4 right-4 p-2 rounded-xl text-slate-400 hover:text-white hover:bg-slate-800 transition-colors"
+          className="absolute top-4 right-4 p-2 rounded-xl text-slate-400 hover:text-white hover:bg-white/10 transition-colors"
         >
           <FontAwesomeIcon icon={faXmark} className="h-5 w-5" />
         </button>
@@ -69,22 +69,22 @@ export default function ViewPassModal({ isOpen, participant, onClose }: ViewPass
         {/* Hidden Canvas */}
         <canvas ref={canvasRef} className="hidden" />
 
-        <div className="text-center space-y-1 pt-2">
-          <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 text-xs font-semibold uppercase">
-            <FontAwesomeIcon icon={faQrcode} className="h-3.5 w-3.5" />
+        <div className="text-center space-y-1 pt-1">
+          <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-[#1565C0]/15 border border-[#1565C0]/30 text-[#90CAF9] text-[11px] font-semibold uppercase">
+            <FontAwesomeIcon icon={faQrcode} className="h-3 w-3" />
             <span>Saved QR Pass</span>
           </div>
-          <h3 className="text-xl font-bold text-white">{participant.name}</h3>
-          <p className="text-sm font-mono text-slate-400">{participant.mobile}</p>
+          <h3 className="text-xl font-extrabold text-white">{participant.name}</h3>
+          <p className="text-xs font-mono text-[#90CAF9]">{participant.mobile}</p>
         </div>
 
         {/* QR Preview Box */}
-        <div className="p-6 rounded-2xl bg-gradient-to-b from-slate-950 to-slate-900 border border-indigo-500/20 text-center space-y-4 shadow-inner">
-          <div className="inline-block p-4 rounded-2xl bg-white shadow-xl">
+        <div className="p-5 rounded-2xl bg-[#050E1A] border border-white/10 text-center space-y-3.5 shadow-inner">
+          <div className="inline-block p-3.5 rounded-2xl bg-white shadow-2xl">
             {qrUrl ? (
-              <img src={qrUrl} alt="Participant Saved QR" className="w-52 h-52 object-contain" />
+              <img src={qrUrl} alt="Participant Saved QR" className="w-48 h-48 sm:w-52 sm:h-52 object-contain" />
             ) : (
-              <div className="w-52 h-52 flex items-center justify-center text-slate-400 animate-pulse">
+              <div className="w-48 h-48 sm:w-52 sm:h-52 flex items-center justify-center text-slate-400 animate-pulse">
                 Loading QR Pass...
               </div>
             )}
@@ -92,25 +92,25 @@ export default function ViewPassModal({ isOpen, participant, onClose }: ViewPass
 
           <div className="space-y-1">
             {participant.organization && (
-              <p className="text-sm font-medium text-indigo-300">
+              <p className="text-xs font-medium text-slate-300">
                 {participant.designation ? `${participant.designation} • ` : ''}
                 {participant.organization}
               </p>
             )}
-            <p className="text-xs text-slate-400 font-mono pt-1">
-              TOKEN: {participant.qrToken}
+            <p className="text-[11px] text-slate-400 font-mono pt-0.5">
+              PASS TOKEN: <span className="text-[#FF9800]">{participant.qrToken}</span>
             </p>
           </div>
         </div>
 
         {/* Action Buttons */}
-        <div className="space-y-3">
+        <div className="space-y-2">
           <button
             onClick={handleDownload}
-            className={`w-full flex items-center justify-center space-x-2 py-3 px-6 rounded-xl font-semibold text-white shadow-lg transition-all ${
+            className={`w-full flex items-center justify-center space-x-2 py-3 px-6 rounded-xl font-bold text-white text-xs sm:text-sm shadow-lg transition-all ${
               downloaded
-                ? 'bg-emerald-600 hover:bg-emerald-500'
-                : 'bg-indigo-600 hover:bg-indigo-500 shadow-indigo-600/30'
+                ? 'bg-[#2E7D32] hover:bg-[#388E3C]'
+                : 'bg-gradient-to-r from-[#1565C0] to-[#2196F3] hover:opacity-95 shadow-[#1565C0]/30'
             }`}
           >
             <FontAwesomeIcon icon={downloaded ? faCheck : faDownload} className="h-4 w-4" />

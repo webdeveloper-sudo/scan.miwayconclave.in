@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { getParticipants, upsertParticipant } from '@/lib/db';
+import { getParticipantsPaginated, upsertParticipant } from '@/lib/db';
 import { bulkImportFromGoogleSheetText } from '@/lib/sheets-sync';
 
 export async function GET(req: NextRequest) {
@@ -7,11 +7,30 @@ export async function GET(req: NextRequest) {
     const { searchParams } = new URL(req.url);
     const query = searchParams.get('q') || undefined;
     const status = searchParams.get('status') as 'ALL' | 'MARKED' | 'UNMARKED' | null;
+    const page = parseInt(searchParams.get('page') || '1', 10);
+    const limit = parseInt(searchParams.get('limit') || '50', 10);
 
-    const participants = await getParticipants(query, status || 'ALL');
-    return NextResponse.json({ success: true, data: participants, total: participants.length });
+    const result = await getParticipantsPaginated({
+      page: isNaN(page) ? 1 : page,
+      limit: isNaN(limit) ? 50 : limit,
+      query,
+      statusFilter: status || 'ALL',
+    });
+
+    return NextResponse.json({
+      success: true,
+      data: result.data,
+      total: result.total,
+      page: result.page,
+      limit: result.limit,
+      totalPages: result.totalPages,
+      stats: result.stats,
+    });
   } catch (err: any) {
-    return NextResponse.json({ success: false, error: err.message || 'Failed to fetch participants' }, { status: 500 });
+    return NextResponse.json(
+      { success: false, error: err.message || 'Failed to fetch participants' },
+      { status: 500 }
+    );
   }
 }
 
