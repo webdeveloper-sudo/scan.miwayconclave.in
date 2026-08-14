@@ -1,0 +1,48 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum AttendanceStatus {
+  UNMARKED
+  MARKED
+}
+
+model Participant {
+  id                  String           @id @default(cuid())
+  name                String
+  mobile              String           @unique
+  email               String?
+  organization        String?
+  designation         String?
+  customFields        Json?
+  qrToken             String           @unique @default(uuid())
+  attendanceStatus    AttendanceStatus @default(UNMARKED)
+  attendanceTimestamp DateTime?
+  createdAt           DateTime         @default(now())
+  updatedAt           DateTime         @updatedAt
+
+  attendanceLogs      AttendanceLog[]
+
+  @@index([mobile])
+  @@index([qrToken])
+  @@index([attendanceStatus])
+}
+
+model AttendanceLog {
+  id            String      @id @default(cuid())
+  participantId String
+  participant   Participant @relation(fields: [participantId], references: [id], onDelete: Cascade)
+  action        String      // 'SCAN_MARKED', 'MANUAL_MARKED', 'UNMARKED', 'REJECTED'
+  scannedBy     String?     // Optional identifier for volunteer scanner
+  timestamp     DateTime    @default(now())
+
+  @@index([participantId])
+}
