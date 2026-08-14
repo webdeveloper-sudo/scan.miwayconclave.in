@@ -7,7 +7,7 @@ export interface ParticipantData {
   email?: string | null;
   organization?: string | null;
   designation?: string | null;
-  customFields?: Record<string, any> | null;
+  customFields?: any;
   qrToken?: string;
   attendanceStatus?: 'UNMARKED' | 'MARKED';
   attendanceTimestamp?: Date | string | null;
@@ -219,16 +219,30 @@ export async function getParticipantById(id: string): Promise<ParticipantData | 
   }
 }
 
+export interface ScanResultSuccess {
+  success: true;
+  status: 'MARKED' | 'ALREADY_MARKED';
+  participant: ParticipantData;
+  message: string;
+}
+
+export interface ScanResultError {
+  success: false;
+  error: string;
+}
+
+export type ScanResult = ScanResultSuccess | ScanResultError;
+
 /**
  * Atomic Attendance Scanning Endpoint Handler
  * Designed for 5-6 simultaneous scanners with idempotency and zero duplicate-marking race conditions.
  */
-export async function scanAndMarkAttendance(qrToken: string, scannedBy?: string) {
+export async function scanAndMarkAttendance(qrToken: string, scannedBy?: string): Promise<ScanResult> {
   const now = new Date();
 
   try {
     // Atomic Prisma transaction: fetch participant and update only if UNMARKED
-    const result = await prisma.$transaction(async (tx) => {
+    const result = await prisma.$transaction(async (tx: any) => {
       const participant = await tx.participant.findUnique({
         where: { qrToken },
       });
@@ -272,7 +286,7 @@ export async function scanAndMarkAttendance(qrToken: string, scannedBy?: string)
       };
     });
 
-    return result;
+    return result as ScanResult;
   } catch (err) {
     // Memory store fallback handling with atomic lock logic
     seedMemoryIfEmpty();
