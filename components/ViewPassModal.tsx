@@ -1,8 +1,8 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ParticipantData } from '@/lib/db';
-import { generateQrDataUrl, drawPassCardOnCanvas, formatDownloadFilename } from '@/lib/qr-generator';
+import { generateQrDataUrl, formatDownloadFilename } from '@/lib/qr-generator';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faDownload, faXmark, faCheck, faQrcode } from '@fortawesome/free-solid-svg-icons';
 
@@ -13,7 +13,6 @@ interface ViewPassModalProps {
 }
 
 export default function ViewPassModal({ isOpen, participant, onClose }: ViewPassModalProps) {
-  const canvasRef = useRef<HTMLCanvasElement>(null);
   const [qrUrl, setQrUrl] = useState<string>('');
   const [downloaded, setDownloaded] = useState<boolean>(false);
 
@@ -23,10 +22,6 @@ export default function ViewPassModal({ isOpen, participant, onClose }: ViewPass
       try {
         const dataUrl = await generateQrDataUrl(participant.qrToken);
         setQrUrl(dataUrl);
-
-        if (canvasRef.current) {
-          await drawPassCardOnCanvas(canvasRef.current, participant, dataUrl);
-        }
       } catch (err) {
         console.error('Failed to prepare pass preview:', err);
       }
@@ -40,13 +35,12 @@ export default function ViewPassModal({ isOpen, participant, onClose }: ViewPass
   if (!isOpen || !participant) return null;
 
   const handleDownload = () => {
-    if (!canvasRef.current) return;
-    const filename = formatDownloadFilename(participant.name, participant.mobile);
+    if (!qrUrl) return;
+    const filename = formatDownloadFilename(participant.name, participant.organization);
 
-    const imageURI = canvasRef.current.toDataURL('image/png');
     const link = document.createElement('a');
     link.download = filename;
-    link.href = imageURI;
+    link.href = qrUrl;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -54,6 +48,8 @@ export default function ViewPassModal({ isOpen, participant, onClose }: ViewPass
     setDownloaded(true);
     setTimeout(() => setDownloaded(false), 3000);
   };
+
+  const downloadFilename = formatDownloadFilename(participant.name, participant.organization);
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 backdrop-blur-md p-4 overflow-y-auto">
@@ -66,13 +62,10 @@ export default function ViewPassModal({ isOpen, participant, onClose }: ViewPass
           <FontAwesomeIcon icon={faXmark} className="h-5 w-5" />
         </button>
 
-        {/* Hidden Canvas */}
-        <canvas ref={canvasRef} className="hidden" />
-
         <div className="text-center space-y-1 pt-1">
           <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-[#1565C0]/15 border border-[#1565C0]/30 text-[#90CAF9] text-[11px] font-semibold uppercase">
             <FontAwesomeIcon icon={faQrcode} className="h-3 w-3" />
-            <span>Saved QR Pass</span>
+            <span>Participant QR</span>
           </div>
           <h3 className="text-xl font-extrabold text-white">{participant.name}</h3>
           <p className="text-xs font-mono text-[#90CAF9]">{participant.mobile}</p>
@@ -85,7 +78,7 @@ export default function ViewPassModal({ isOpen, participant, onClose }: ViewPass
               <img src={qrUrl} alt="Participant Saved QR" className="w-48 h-48 sm:w-52 sm:h-52 object-contain" />
             ) : (
               <div className="w-48 h-48 sm:w-52 sm:h-52 flex items-center justify-center text-slate-400 animate-pulse">
-                Loading QR Pass...
+                Loading QR Code...
               </div>
             )}
           </div>
@@ -107,6 +100,7 @@ export default function ViewPassModal({ isOpen, participant, onClose }: ViewPass
         <div className="space-y-2">
           <button
             onClick={handleDownload}
+            disabled={!qrUrl}
             className={`w-full flex items-center justify-center space-x-2 py-3 px-6 rounded-xl font-bold text-white text-xs sm:text-sm shadow-lg transition-all ${
               downloaded
                 ? 'bg-[#2E7D32] hover:bg-[#388E3C]'
@@ -114,8 +108,11 @@ export default function ViewPassModal({ isOpen, participant, onClose }: ViewPass
             }`}
           >
             <FontAwesomeIcon icon={downloaded ? faCheck : faDownload} className="h-4 w-4" />
-            <span>{downloaded ? 'Pass Downloaded!' : 'Download QR Pass'}</span>
+            <span>{downloaded ? 'QR Code Downloaded!' : 'Download QR Code'}</span>
           </button>
+          <p className="text-[10px] text-slate-400 text-center">
+            Saved as: <span className="font-mono text-slate-300">{downloadFilename}</span>
+          </p>
         </div>
       </div>
     </div>

@@ -1,13 +1,16 @@
 import QRCode from 'qrcode';
 import { ParticipantData } from './db';
 
+/**
+ * Generates a high-resolution plain QR Code image data URL
+ */
 export async function generateQrDataUrl(qrToken: string): Promise<string> {
   try {
     const url = await QRCode.toDataURL(qrToken, {
-      width: 400,
+      width: 600,
       margin: 2,
       color: {
-        dark: '#050E1A',
+        dark: '#000000',
         light: '#ffffff',
       },
       errorCorrectionLevel: 'H',
@@ -19,21 +22,34 @@ export async function generateQrDataUrl(qrToken: string): Promise<string> {
   }
 }
 
-export function formatDownloadFilename(name: string, mobile: string): string {
+/**
+ * Formats the download filename as [name_org].png
+ */
+export function formatDownloadFilename(name?: string | null, organization?: string | null): string {
   const cleanName = (name || 'participant')
     .toLowerCase()
     .trim()
     .replace(/[^a-z0-9]+/g, '_')
     .replace(/^_+|_+$/g, '');
 
-  const cleanMobile = (mobile || '0000000000').replace(/[^0-9]/g, '');
+  const cleanOrg = (organization || '')
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9]+/g, '_')
+    .replace(/^_+|_+$/g, '');
 
-  return `${cleanName}_${cleanMobile}_pass.png`;
+  if (cleanOrg) {
+    return `${cleanName}_${cleanOrg}.png`;
+  }
+  return `${cleanName}.png`;
 }
 
 /**
- * Draws an official styled Event VIP QR Pass Badge on an HTML5 canvas for downloading
+ * [COMMENTED OUT AS PER REQUIREMENT]
+ * Previous official styled Event VIP QR Pass Badge Canvas Renderer.
+ * Commented down in favor of direct plain QR image download ([name_org].png).
  */
+/*
 export function drawPassCardOnCanvas(
   canvas: HTMLCanvasElement,
   participant: ParticipantData,
@@ -162,3 +178,4 @@ export function drawPassCardOnCanvas(
     qrImg.src = qrDataUrl;
   });
 }
+*/

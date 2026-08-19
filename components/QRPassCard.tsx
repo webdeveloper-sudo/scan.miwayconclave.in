@@ -1,8 +1,8 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ParticipantData } from '@/lib/db';
-import { generateQrDataUrl, drawPassCardOnCanvas, formatDownloadFilename } from '@/lib/qr-generator';
+import { generateQrDataUrl, formatDownloadFilename } from '@/lib/qr-generator';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faDownload, faQrcode, faCheck, faShieldHalved } from '@fortawesome/free-solid-svg-icons';
 
@@ -11,7 +11,6 @@ interface QRPassCardProps {
 }
 
 export default function QRPassCard({ participant }: QRPassCardProps) {
-  const canvasRef = useRef<HTMLCanvasElement>(null);
   const [qrUrl, setQrUrl] = useState<string>('');
   const [isRendering, setIsRendering] = useState<boolean>(true);
   const [downloaded, setDownloaded] = useState<boolean>(false);
@@ -23,10 +22,6 @@ export default function QRPassCard({ participant }: QRPassCardProps) {
         setIsRendering(true);
         const dataUrl = await generateQrDataUrl(participant.qrToken);
         setQrUrl(dataUrl);
-
-        if (canvasRef.current) {
-          await drawPassCardOnCanvas(canvasRef.current, participant, dataUrl);
-        }
       } catch (err) {
         console.error('Pass rendering failed:', err);
       } finally {
@@ -38,13 +33,12 @@ export default function QRPassCard({ participant }: QRPassCardProps) {
   }, [participant]);
 
   const handleDownload = () => {
-    if (!canvasRef.current) return;
-    const filename = formatDownloadFilename(participant.name, participant.mobile);
+    if (!qrUrl) return;
+    const filename = formatDownloadFilename(participant.name, participant.organization);
 
-    const imageURI = canvasRef.current.toDataURL('image/png');
     const link = document.createElement('a');
     link.download = filename;
-    link.href = imageURI;
+    link.href = qrUrl;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -52,6 +46,8 @@ export default function QRPassCard({ participant }: QRPassCardProps) {
     setDownloaded(true);
     setTimeout(() => setDownloaded(false), 3000);
   };
+
+  const downloadFilename = formatDownloadFilename(participant.name, participant.organization);
 
   return (
     <div className="flex flex-col items-center justify-center p-5 sm:p-6 rounded-3xl glass-card border border-white/10 shadow-2xl space-y-5 max-w-md w-full mx-auto">
@@ -65,9 +61,6 @@ export default function QRPassCard({ participant }: QRPassCardProps) {
         <p className="text-xs font-mono text-[#90CAF9]">{participant.mobile}</p>
       </div>
 
-      {/* Hidden high-res canvas for rendering export PNG */}
-      <canvas ref={canvasRef} className="hidden" />
-
       {/* Visual Interactive Pass Card Preview */}
       <div className="relative group w-full overflow-hidden rounded-2xl bg-gradient-to-b from-[#050E1A] via-[#0A1929] to-[#050E1A] border border-[#2196F3]/30 p-5 shadow-inner space-y-4 text-center">
         {/* Pass Top Accent Line */}
@@ -77,7 +70,7 @@ export default function QRPassCard({ participant }: QRPassCardProps) {
           MIWAY Conclave 2026 Pass
         </div>
 
-        {/* QR Code Container */}
+        {/* Plain QR Code Container */}
         <div className="inline-block p-3.5 rounded-2xl bg-white shadow-2xl">
           {qrUrl ? (
             <img src={qrUrl} alt="Participant QR Code" className="w-48 h-48 sm:w-52 sm:h-52 object-contain" />
@@ -108,7 +101,7 @@ export default function QRPassCard({ participant }: QRPassCardProps) {
       {/* Download Action Button */}
       <button
         onClick={handleDownload}
-        disabled={isRendering}
+        disabled={isRendering || !qrUrl}
         className={`w-full flex items-center justify-center space-x-2 py-3 px-6 rounded-xl font-bold text-white text-xs sm:text-sm shadow-lg transition-all duration-150 active:scale-[0.98] ${
           downloaded
             ? 'bg-[#2E7D32] hover:bg-[#388E3C] shadow-[#2E7D32]/30'
@@ -116,10 +109,10 @@ export default function QRPassCard({ participant }: QRPassCardProps) {
         }`}
       >
         <FontAwesomeIcon icon={downloaded ? faCheck : faDownload} className="h-4 w-4" />
-        <span>{downloaded ? 'Pass Downloaded!' : 'Download Official Pass Badge'}</span>
+        <span>{downloaded ? 'QR Code Downloaded!' : 'Download QR Code'}</span>
       </button>
       <p className="text-[10px] text-slate-400 text-center">
-        Saved as: <span className="font-mono text-slate-300">{formatDownloadFilename(participant.name, participant.mobile)}</span>
+        Saved as: <span className="font-mono text-slate-300">{downloadFilename}</span>
       </p>
     </div>
   );
